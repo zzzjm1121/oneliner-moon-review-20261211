@@ -47,3 +47,11 @@ MAKEFUN_OUTPUT_DIR=/tmp/mf-out python3 main.py
 - Competition: One Line: The Moon's Review of Earth
 - Reward: $2, top 3 paid
 - Deadline: 2026-12-12 13:45 CST
+
+## Notes
+
+The line leans on the Moon's two longest-running jobs: tugging the tides and
+watching the night side. Light pollution is the twist — the one thing Earth
+made that hides the Moon from the very species that used to navigate by it.
+Read it aloud and the sting lands on "stop looking up": the review is not
+about the tides failing, but about the audience leaving.
